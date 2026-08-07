@@ -1,0 +1,14 @@
+{
+  "name": "xcert-mini-htmx",
+  "private": true,
+  "scripts": {
+    "dev:css": "tailwindcss -i ./static/src.css -o ./static/styles.css --watch",
+    "build:css": "tailwindcss -i ./static/src.css -o ./static/styles.css --minify"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.19",
+    "daisyui": "^4.12.14",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.10"
+  }
+}

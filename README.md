@@ -1,0 +1,112 @@
+<h1 align="center">AI Certification Site HTMX</h1>
+
+<p align="center">
+  A compact document-certification workflow prototype built with Python, FastHTML, HTMX, and Tailwind CSS.
+</p>
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-FastHTML-3776AB?logo=python&logoColor=white">
+  <img alt="HTMX" src="https://img.shields.io/badge/HTMX-interactions-3366CC?logo=htmx&logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-UI-06B6D4?logo=tailwindcss&logoColor=white">
+  <img alt="Status" src="https://img.shields.io/badge/status-prototype-F59E0B">
+</p>
+
+## Overview
+
+AI Certification Site HTMX explores a lightweight workflow for turning uploaded technical PDFs into structured certification-style summaries. It combines server-rendered Python views with targeted HTMX updates, keeping the interface responsive without a large client-side framework.
+
+The prototype supports company metadata, document upload and validation, certification history, and downloadable summary output.
+
+## Core Workflow
+
+1. Sign in to the workspace.
+2. Maintain company and certification-program information.
+3. Upload a PDF and choose its document type.
+4. Extract text and generate a structured certification summary.
+5. Review saved certifications.
+6. Download results as text or PDF.
+
+## Supported Document Types
+
+- Requirements Specification
+- Verification & Validation Plan
+- Compliance Matrix / Traceability
+- Test Procedure
+- Safety Assessment Summary
+
+## Highlights
+
+- Server-rendered FastHTML interface
+- Partial-page HTMX form submissions and updates
+- PDF text extraction with pypdf
+- Certification-style summary generation
+- Local JSON persistence for fictional prototype data
+- Certification history with deletion controls
+- Text and PDF export
+- Responsive Tailwind CSS and DaisyUI interface
+- Environment-configured, session-protected workspace routes
+
+## Technology
+
+| Area | Technology |
+| --- | --- |
+| Application | Python, FastHTML, Uvicorn |
+| Interactions | HTMX |
+| Styling | Tailwind CSS, DaisyUI, PostCSS |
+| Documents | pypdf, ReportLab |
+| Prototype storage | JSON files |
+
+## Project Structure
+
+~~~text
+.
+├── backend/       # Application setup, routes, services, and storage
+├── frontend/      # Layouts, pages, and reusable components
+├── static/        # Generated CSS, source styles, and favicon
+├── data/          # Fictional local prototype data
+├── main.py        # ASGI application entry point
+└── requirements.txt
+~~~
+
+## Local Development
+
+### 1. Install Python dependencies
+
+~~~bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+~~~
+
+### 2. Install and build the CSS
+
+~~~bash
+npm install
+npm run build:css
+~~~
+
+### 3. Configure authentication
+
+Copy `.env.example` to `.env`, replace every placeholder, and export `APP_USERNAME`, `APP_PASSWORD`, and `SESSION_SECRET` in your shell or deployment platform. The `.env` file is ignored by Git.
+
+### 4. Start the application
+
+~~~bash
+uvicorn main:app --reload
+~~~
+
+Then open `http://127.0.0.1:8000`.
+
+## Prototype Notice
+
+This repository is a product prototype, not a production certification authority. Generated summaries must be reviewed by a qualified person before any compliance or certification decision.
+
+Before production deployment, use production-grade persistence, validate uploaded files rigorously, and add role-based authorization, audit logging, testing, and operational safeguards.
+
+## Privacy
+
+This public repository contains fictional demonstration records only. Uploaded technical documents may contain confidential information; do not use sensitive documents unless the environment, storage, retention, and access controls have been reviewed and approved.
+
+## Ownership
+
+This project is shared publicly for portfolio review. All source code, product concepts, and related assets remain reserved by their respective owner unless explicitly stated otherwise.

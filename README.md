@@ -110,3 +110,5 @@ This public repository contains fictional demonstration records only. Uploaded t
 ## Ownership
 
 This project is shared publicly for portfolio review. All source code, product concepts, and related assets remain reserved by their respective owner unless explicitly stated otherwise.
+
+Copyright © 2026 Spyridon Charitakis. All rights reserved. No permission is granted to copy, modify, distribute, or use this project or its assets without prior written authorization.

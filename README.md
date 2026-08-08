@@ -17,6 +17,30 @@ AI Certification Site HTMX explores a lightweight workflow for turning uploaded 
 
 The prototype supports company metadata, document upload and validation, certification history, and downloadable summary output.
 
+## Product Preview
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/01-workspace-overview.png" width="100%" alt="AI Certification Site workspace overview"><br>
+      <strong>Workspace overview</strong><br>
+      <sub>Manage company, programme, and contact information.</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/02-certification-workflow.png" width="100%" alt="AI Certification Site document upload workflow"><br>
+      <strong>Certification workflow</strong><br>
+      <sub>Upload technical PDFs and select the required document type.</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/03-certification-history.png" width="100%" alt="AI Certification Site saved certification outputs"><br>
+      <strong>Certification history</strong><br>
+      <sub>Review, manage, and download generated certification outputs.</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>All screenshots contain fictional demonstration data.</sub></p>
+
 ## Core Workflow
 
 1. Sign in to the workspace.

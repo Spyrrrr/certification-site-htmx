@@ -125,6 +125,21 @@ uvicorn main:app --reload
 
 Then open `http://127.0.0.1:8000`.
 
+## Try the Demo Workflow
+
+A fictional, extraction-friendly verification plan is included at
+`examples/aeroguard_vvp_test_document.pdf`.
+
+1. Sign in to the local workspace.
+2. Open the document upload workflow.
+3. Select **Verification & Validation Plan** as the document type.
+4. Upload the sample PDF and generate its certification summary.
+5. Compare the result with the extraction checklist on the final page.
+
+The sample deliberately contains passed, failed, conditional, planned, and
+incomplete evidence. It should produce a **not ready for certification**
+assessment and must not be treated as a real engineering or compliance record.
+
 ## Prototype Notice
 
 This repository is a product prototype, not a production certification authority. Generated summaries must be reviewed by a qualified person before any compliance or certification decision.
